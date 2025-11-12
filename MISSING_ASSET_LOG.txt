@@ -1,0 +1,89 @@
+MISSING ASSET LOG
+==================
+
+This file documents any missing assets from the uploaded ZIP files and the fallback strategies used.
+
+ASSET EXTRACTION STATUS:
+------------------------
+
+1. audio.zip
+   Status: Copied to /public/assets/audio.zip
+   Note: ZIP extraction should be done at build time or manually
+   Fallback: Using placeholder audio path /assets/audio/the-only-exception.mp3
+
+2. fonts.zip
+   Status: Copied to /public/assets/fonts.zip
+   Note: Using Google Fonts (Pacifico, Quicksand) as primary fonts
+   Fallback: System fonts as final fallback
+
+3. timeline 1-8.zip
+   Status: Copied to /public/assets/timeline_1-8.zip
+   Fallback: Using placeholder images from Picsum
+
+4. foto untuk timeline 6 dan 7.zip
+   Status: Copied to /public/assets/foto_untuk_timeline_6_dan_7.zip
+   Note: Target 36 photos for gallery
+   Fallback: Generated placeholder images (https://picsum.photos/seed/*/400/400)
+
+5. scrapbook.zip
+   Status: Copied to /public/assets/scrapbook.zip
+   Fallback: Using placeholder scrapbook image
+
+6. latar belakang ombak.zip
+   Status: Copied to /public/assets/latar_belakang_ombak.zip
+   Fallback: CSS gradient background for T1
+
+7. latar belakang timeline 3-8.zip
+   Status: Copied to /public/assets/latar_belakang_timeline_3_-_8.zip
+   Fallback: CSS gradient background for T3-T8
+
+8. PWA Icons
+   Status: Not generated yet
+   Required: /public/assets/icons/icon-192.png
+            /public/assets/icons/icon-512.png
+   Note: Generate icons from project logo or birthday theme
+
+EXTRACTION INSTRUCTIONS:
+-------------------------
+
+To extract and organize assets properly:
+
+1. Extract all ZIP files to their designated folders:
+   - audio.zip → /public/assets/audio/
+   - fonts.zip → /public/assets/fonts/
+   - timeline_1-8.zip → /public/assets/images/main/
+   - foto_untuk_timeline_6_dan_7.zip → /public/assets/images/timeline-6-7/
+   - scrapbook.zip → /public/assets/images/scrapbook/
+   - latar_belakang_ombak.zip → /public/assets/backgrounds/ombak/
+   - latar_belakang_timeline_3_-_8.zip → /public/assets/backgrounds/t3-t8/
+
+2. Verify audio file naming:
+   - Primary audio should be: /public/assets/audio/the-only-exception.mp3
+   - If different, update src/pages/Index.tsx AUDIO_SRC constant
+
+3. Generate PWA icons (192x192 and 512x512 PNG) and place in /public/assets/icons/
+
+4. Update image imports in components if filenames differ from placeholders
+
+FALLBACK STRATEGIES:
+--------------------
+
+- All backgrounds: Using CSS gradients as fallback
+- Gallery photos: Using Picsum placeholder images with unique seeds
+- CD image: Using emoji 💿 as stylized representation
+- Fish decoration: Using emoji 🐠
+- Scrapbook: Using Picsum placeholder with appropriate seed
+
+PRODUCTION READINESS:
+---------------------
+
+Before final deployment:
+1. [ ] Extract all ZIP files to proper folders
+2. [ ] Verify audio file path and format
+3. [ ] Generate PWA icons
+4. [ ] Replace placeholder images with actual photos
+5. [ ] Test all asset loading in production build
+6. [ ] Verify preloader loads all actual assets
+7. [ ] Update this log with final asset count and any remaining issues
+
+Last Updated: [Generated at project creation]
